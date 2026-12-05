@@ -34,3 +34,7 @@ Naprawiono funkcję kopiowania w całej aplikacji (biblioteka 24 promptów, 27 s
 - Zakładka Notion zawiera instrukcję i gotowe prompty do utworzenia, odczytu i testu zapisu własnej przestrzeni.
 - Usunięto odnośniki do prywatnych baz i prywatnego pluginu autora, także z przykładowego rekordu projektu.
 - Aplikacja nie integruje się bezpośrednio z Notion i nie przekazuje żadnych zapisanych szkiców do zewnętrznego serwera.
+
+
+## Aktualizacja 1.4 — uniwersalny szablon Notion
+W zakładce „Notion i integracje” znajduje się kompletny, ogólny wzór trzech baz (Projekty, Sesje, Decyzje i działania) z typami pól, relacjami i przykładowymi rekordami. Można go skopiować lub pobrać jako JSON specyfikacji. To **nie jest plik importu Notion** ani połączenie do baz autora. Każdy użytkownik zakłada własną przestrzeń, a Notion pozostaje opcjonalne.
