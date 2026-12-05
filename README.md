@@ -10,11 +10,11 @@ Otwórz plik `index.html` w przeglądarce. Strona jest statyczna i nie wymaga in
 - działające wyszukiwanie i filtry, karty 20 Skills, kopiowanie poleceń;
 - kreator zgłoszenia do RADA 21;
 - zapisywanie szkiców do `localStorage` w przeglądarce oraz eksport/import JSON;
-- linki do istniejącego pluginu i stron Notion;
+- instrukcja opcjonalnego podłączenia WŁASNEGO Notion, bez linków do prywatnych baz autora;
 - responsywny układ dla komputerów i telefonów.
 
 ## Ważne ograniczenia
-To **prototyp interaktywny / witryna prezentacyjna**, nie pełny panel produkcyjny. Nie uruchamia RADA 21 ani modeli AI z poziomu strony. Nie posiada autoryzacji, nie zapisuje do Notion, nie jest wieloużytkownikowym SaaS. Dane lokalne nie są synchronizowane między urządzeniami. Przekazanie prywatnego linku pluginu lub Notion nie zapewnia osobom trzecim dostępu.
+To **prototyp interaktywny / witryna prezentacyjna**, nie pełny panel produkcyjny. Nie uruchamia RADA 21 ani modeli AI z poziomu strony. Nie posiada autoryzacji, nie zapisuje do Notion, nie jest wieloużytkownikowym SaaS. Dane lokalne nie są synchronizowane między urządzeniami. Notion nie jest wymagane do działania strony ani korzystania z promptów. Każdy użytkownik tworzy własne bazy i łączy własne konto, jeżeli tego potrzebuje. Publiczny frontend nie zawiera linków do prywatnych baz autora.
 
 ## Publikacja
 Witrynę można opublikować jako statyczną stronę na Vercel, Netlify lub GitHub Pages po sprawdzeniu zawartości, dostępności i polityki udostępniania. Nie umieszczaj sekretów, tokenów Notion ani danych klientów w publicznych plikach.
@@ -27,3 +27,10 @@ W zakładce **Sprawy dla Sztabu** każda z 27 kart ma teraz przycisk **Zobacz pr
 
 ## Aktualizacja 1.2 — kopiowanie promptów
 Naprawiono funkcję kopiowania w całej aplikacji (biblioteka 24 promptów, 27 spraw, generator, karty ekspertów, sesje lokalne i testy Notion). Najpierw używany jest bezpieczny Clipboard API, potem awaryjne kopiowanie przez zaznaczony element. Gdy przeglądarka blokuje oba mechanizmy (np. lokalny `file://`), otwiera się okno z pełnym automatycznie zaznaczonym promptem do skopiowania za pomocą Ctrl+C / Cmd+C. Komunikat „Skopiowano” wyświetla się tylko po potwierdzonym powodzeniu metody.
+
+## Aktualizacja 1.3 — prywatność i opcjonalne Notion
+- Notion jest opcjonalne. Korzystanie z RADA 21, katalogu, generatora i kopiowania promptów nie wymaga konta Notion.
+- Każdy użytkownik buduje własne, odrębne bazy: Projekty, Sesje, Decyzje i działania. Podłączenie konta nie tworzy tych baz samoistnie.
+- Zakładka Notion zawiera instrukcję i gotowe prompty do utworzenia, odczytu i testu zapisu własnej przestrzeni.
+- Usunięto odnośniki do prywatnych baz i prywatnego pluginu autora, także z przykładowego rekordu projektu.
+- Aplikacja nie integruje się bezpośrednio z Notion i nie przekazuje żadnych zapisanych szkiców do zewnętrznego serwera.
