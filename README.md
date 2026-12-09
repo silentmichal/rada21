@@ -38,3 +38,11 @@ Naprawiono funkcję kopiowania w całej aplikacji (biblioteka 24 promptów, 27 s
 
 ## Aktualizacja 1.4 — uniwersalny szablon Notion
 W zakładce „Notion i integracje” znajduje się kompletny, ogólny wzór trzech baz (Projekty, Sesje, Decyzje i działania) z typami pól, relacjami i przykładowymi rekordami. Można go skopiować lub pobrać jako JSON specyfikacji. To **nie jest plik importu Notion** ani połączenie do baz autora. Każdy użytkownik zakłada własną przestrzeń, a Notion pozostaje opcjonalne.
+
+
+## Aktualizacja — Wirtualne biuro i plan orkiestracji n8n
+- Zakładka **Wirtualne biuro** w głównej aplikacji zawiera osadzoną, interaktywną mapę moderatora AAA, 10 ekspertów A01–A10 oraz 10 mędrców M01–M10.
+- Samodzielna wersja biura: [`wirtualne-biuro.html`](./wirtualne-biuro.html).
+- Kompletny plan architektoniczny: [`docs/RADA21_PLAN_ORKIESTRACJI_N8N.md`](./docs/RADA21_PLAN_ORKIESTRACJI_N8N.md).
+- **RADA 21 pozostaje Radą Ekspertów**. Osobny zespół wykonawczy AI to oddzielny przyszły produkt.
+- Workflowy n8n, statusy agentów i wymiana danych nie są jeszcze wdrożone; mapa biura jest demonstracją UI. Notion pozostaje opcjonalny.
