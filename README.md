@@ -6,7 +6,7 @@ Samodzielny demonstracyjny frontend dla projektu RADA 21 (MVP 0.1.0).
 Otwórz plik `index.html` w przeglądarce. Strona jest statyczna i nie wymaga instalowania bibliotek ani serwera. Fonty Google są opcjonalne i wymagają połączenia internetowego.
 
 ## Funkcje
-- 9 zakładek: Pulpit, Architektura, Rada 21, Zastosowania, 24 prompty, Generator zgłoszenia, Lokalny rejestr, Notion, Roadmapa;
+- 11 zakładek: Pulpit, Architektura, Rada 21, Wirtualne biuro, Zastosowania, 24 prompty, Generator zgłoszenia, Lokalny rejestr, Notion, Pomoc i szkolenie, Roadmapa;
 - działające wyszukiwanie i filtry, karty 20 Skills, kopiowanie poleceń;
 - kreator zgłoszenia do RADA 21;
 - zapisywanie szkiców do `localStorage` w przeglądarce oraz eksport/import JSON;
@@ -41,7 +41,7 @@ W zakładce „Notion i integracje” znajduje się kompletny, ogólny wzór trz
 
 
 ## Aktualizacja — Wirtualne biuro i plan orkiestracji n8n
-- Zakładka **Wirtualne biuro** w głównej aplikacji zawiera osadzoną, interaktywną mapę moderatora AAA, 10 ekspertów A01–A10 oraz 10 mędrców M01–M10.
+- Zakładka **Wirtualne biuro** w głównej aplikacji zawiera bezpośrednio zintegrowaną, interaktywną mapę moderatora AAA, 10 ekspertów A01–A10 oraz 10 mędrców M01–M10.
 - Samodzielna wersja biura: [`wirtualne-biuro.html`](./wirtualne-biuro.html).
 - Kompletny plan architektoniczny: [`docs/RADA21_PLAN_ORKIESTRACJI_N8N.md`](./docs/RADA21_PLAN_ORKIESTRACJI_N8N.md).
 - **RADA 21 pozostaje Radą Ekspertów**. Osobny zespół wykonawczy AI to oddzielny przyszły produkt.
