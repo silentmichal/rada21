@@ -46,3 +46,13 @@ W zakładce „Notion i integracje” znajduje się kompletny, ogólny wzór trz
 - Kompletny plan architektoniczny: [`docs/RADA21_PLAN_ORKIESTRACJI_N8N.md`](./docs/RADA21_PLAN_ORKIESTRACJI_N8N.md).
 - **RADA 21 pozostaje Radą Ekspertów**. Osobny zespół wykonawczy AI to oddzielny przyszły produkt.
 - Workflowy n8n, statusy agentów i wymiana danych nie są jeszcze wdrożone; mapa biura jest demonstracją UI. Notion pozostaje opcjonalny.
+
+
+## Aktualizacja 1.5 — wsparcie testerów i szkolenie startowe
+- Nowa zakładka **Pomoc i szkolenie** z wyszukiwalnym FAQ odpowiadającym na 16 pytań użytkowniczki.
+- Interaktywna ścieżka startowa dla nietechnicznych użytkowników, przejścia do generatora, biblioteki, lokalnych projektów i własnego Notion.
+- Dwa gotowe prompty do kopiowania: analiza także bez pluginu i przeniesienie raportu rynku/workbooka do własnego Notion.
+- Po zapisaniu szkicu aplikacja przenosi do «Projekty i sesje». Wyraźny opis localStorage i ograniczeń prywatności.
+- Generator zawiera bezpośredni przycisk otwierania ChatGPT, ponieważ frontend nie przesyła danych do ChatGPT automatycznie.
+- Karty baz Notion zostały oznaczone jako wzór, a obok dodano działające przejście do instrukcji dla początkujących.
+- Nie obiecuje, że prywatny plugin działa na każdym planie; odróżnia niezależne prompty od uruchomienia Skills i od rzeczywistych zapisów Notion.
