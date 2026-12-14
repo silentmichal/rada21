@@ -56,3 +56,12 @@ W zakładce „Notion i integracje” znajduje się kompletny, ogólny wzór trz
 - Generator zawiera bezpośredni przycisk otwierania ChatGPT, ponieważ frontend nie przesyła danych do ChatGPT automatycznie.
 - Karty baz Notion zostały oznaczone jako wzór, a obok dodano działające przejście do instrukcji dla początkujących.
 - Nie obiecuje, że prywatny plugin działa na każdym planie; odróżnia niezależne prompty od uruchomienia Skills i od rzeczywistych zapisów Notion.
+
+
+## Biuro RADA 21 3D — WebGL (grudzień 2026)
+- `wirtualne-biuro.html` udostępnia pełnoekranowy symulator spaceru po czterech pomieszczeniach: Pracownia AI, Strefa kawy, Sala szkoleniowa, Centrum automatyzacji.
+- `biuro3d.js` jest modułem Three.js ESModules; ładuje bibliotekę z zewnętrznego CDN (`esm.sh`), dlatego wymagany jest dostęp do Internetu. Repozytorium zachowuje statyczny hosting, **nie jest to React/TypeScript**.
+- Rzeczywista geometria 3D: meble, stanowiska 20 perspektyw, avatar TOBI, mapa z teleportacją, WASD, rozglądanie, joystick dotykowy, podstawowe kolizje, interakcje i dialogi demonstracyjne.
+- Główna zakładka «Wirtualne biuro» osadza scenę WebGL we własnym interaktywnym widoku; dodatkowo dostępny jest pełnoekranowy widok.
+- To wersja demonstracyjna bez backendu modeli AI, bez zapisu do Notion i bez żywego statusu agentów; RADA 21 pozostaje Radą Ekspertów, a nie zespołem wykonawczym.
+- Nie przeprowadzono testu wizualnego na rzeczywistych urządzeniach. W razie braku WebGL lub połączenia CDN scena nie załaduje się.
